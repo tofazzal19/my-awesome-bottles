@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "weight": "500g",
+    "color": "Blue",
+    "lifespan": "2 years",
+    "hotOrCold": "Cold Drinks",
+    "image": "https://images.unsplash.com/photo-1526401485004-2aa7e4b11c54"
+  },
+  {
+    "id": 2,
+    "weight": "750g",
+    "color": "Green",
+    "lifespan": "3 years",
+    "hotOrCold": "Hot Drinks",
+    "image": "https://images.unsplash.com/photo-1510626176961-4b67d0c2b19c"
+  },
+  {
+    "id": 3,
+    "weight": "600g",
+    "color": "Red",
+    "lifespan": "1.5 years",
+    "hotOrCold": "Cold Drinks",
+    "image": "https://images.unsplash.com/photo-1592841200211-1d1c51b05f3c"
+  },
+  {
+    "id": 4,
+    "weight": "900g",
+    "color": "Black",
+    "lifespan": "4 years",
+    "hotOrCold": "Hot and Cold Drinks",
+    "image": "https://images.unsplash.com/photo-1570812139363-6ce0f5e0b7a5"
+  },
+  {
+    "id": 5,
+    "weight": "450g",
+    "color": "White",
+    "lifespan": "2.5 years",
+    "hotOrCold": "Cold Drinks",
+    "image": "https://images.unsplash.com/photo-1580915411957-c0f8d8020f91"
+  }
+]
